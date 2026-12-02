@@ -30,6 +30,7 @@ A weather-based planning tool for real estate agents in the Greater Toronto Area
 npm install
 ```
 
+
 ### 2. Configure environment variables
 
 Create a `.env.local` file in the project root:
@@ -40,6 +41,7 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_publishable_key
 ```
 
 Use your own Supabase project values. Do not commit `.env.local` to GitHub.
+
 
 ### 3. Run the development server
 
@@ -135,8 +137,24 @@ If weather information cannot be loaded, the application displays an error or an
 
 ## AI Tool Usage
 
-ChatGPT was used to assist with project setup, debugging, code explanations, recommendation logic, Supabase integration and documentation.
 
-AI-generated code was reviewed and tested during development. Some integration and JSX issues required manual corrections, including fixing the upcoming showings component and checking that the application displayed saved appointments correctly.
+## AI Tool Usage
 
-All major features were tested in the running application during development.
+ChatGPT was used as an AI assistance tool during development for:
+
+- Project setup and understanding the required implementation.
+- Debugging errors and explaining code.
+- Developing the weather recommendation logic.
+- Supabase integration and database troubleshooting.
+- Improving the user interface and responsive design.
+- Preparing project documentation.
+
+### AI Mistakes and Corrections
+
+During development, some AI-assisted code required manual corrections and testing.
+
+One example involved the upcoming showings component. Initially, the weather status badge was displayed only when forecast data was available. This meant that appointments without available forecast data did not show a status.
+
+I corrected the conditional rendering by moving the weather status badge outside the forecast-data condition. This allowed the application to display a "Forecast pending" status when weather information was not yet available.
+
+All AI-assisted code was reviewed, adjusted where necessary, and tested during development. Final implementation decisions and testing were performed as part of the development process.
