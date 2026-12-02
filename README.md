@@ -135,7 +135,6 @@ If weather information cannot be loaded, the application displays an error or an
 - Authentication and user-specific database access policies would be added before production use.
 - Further improvements could include more detailed weather-based recommendations and additional automated tests.
 
-## AI Tool Usage
 
 
 ## AI Tool Usage
